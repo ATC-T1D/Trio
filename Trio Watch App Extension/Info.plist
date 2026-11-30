@@ -8,5 +8,7 @@
 	</array>
 	<key>AppGroupID</key>
 	<string>$(APP_GROUP_ID)</string>
+	<key>WKSupportsLiveActivityLaunchAttributeTypes</key>
+	<array/>
 </dict>
 </plist>
